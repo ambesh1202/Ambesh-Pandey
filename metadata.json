@@ -1,0 +1,5 @@
+{
+  "name": "Copy of GourmetLens AI",
+  "description": "A Virtual Food Photographer for restaurant owners. Upload menus to generate high-end food photography using Imagen 4.0, and refine results with Gemini 2.5 Flash Image.",
+  "requestFramePermissions": []
+}
